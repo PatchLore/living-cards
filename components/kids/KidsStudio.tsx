@@ -249,12 +249,24 @@ export default function KidsStudio({ initialData, recipientOnly = false, shareId
         </section>
         <nav aria-label="Kids page sections" className="no-print kids-category-nav sticky top-0 z-20 border-b border-parchment-300 bg-parchment-50/95 px-4 py-3 shadow-sm backdrop-blur sm:px-8">
           <div className="mx-auto flex max-w-7xl gap-2 overflow-x-auto pb-1 text-sm font-semibold text-forest-800">
-            <a href="#printables" className="kids-nav-chip">Printable packs</a><a href="#screen-free-packs" className="kids-nav-chip">Screen-free</a><a href="#christmas-packs" className="kids-nav-chip">Christmas</a><a href="#rainy-day-packs" className="kids-nav-chip">Rainy days</a><a href="#printable-bundles" className="kids-nav-chip">Printable bundles</a><a href="#studio" className="kids-nav-chip">Kids Studio</a><a href="#bundles" className="kids-nav-chip">Studio pricing</a><a href="#privacy-trust" className="kids-nav-chip">Parent promise</a>
+            <a href="#printables" className="kids-nav-chip">Printable packs</a><a href="#screen-free-packs" className="kids-nav-chip">Screen-free</a><a href="#christmas-colouring-book" className="kids-nav-chip">Colouring book</a><a href="#christmas-packs" className="kids-nav-chip">Christmas</a><a href="#rainy-day-packs" className="kids-nav-chip">Rainy days</a><a href="#printable-bundles" className="kids-nav-chip">Printable bundles</a><a href="#studio" className="kids-nav-chip">Kids Studio</a><a href="#bundles" className="kids-nav-chip">Studio pricing</a><a href="#privacy-trust" className="kids-nav-chip">Parent promise</a>
           </div>
         </nav>
 
         <section id="printables" className="no-print kids-shop-section px-5 py-12 text-forest-900 sm:px-8 sm:py-16 lg:py-20">
           <div className="mx-auto max-w-7xl">
+            <article id="christmas-colouring-book" className="mb-8 grid scroll-mt-28 overflow-hidden rounded-[2rem] border border-forest-900/10 bg-white shadow-[0_24px_70px_-36px_rgba(15,41,30,.35)] sm:grid-cols-[0.7fr_1.3fr]">
+              <Image src="/kids/christmas-colouring-book-cover.png" alt="Cover of My Christmas Colouring Book by CardRoots" width={1200} height={1697} className="h-full max-h-[30rem] w-full bg-parchment-100 object-contain p-4" />
+              <div className="flex flex-col justify-center p-6 sm:p-9">
+                <p className="kids-eyebrow">Christmas printable · 22-page A4 PDF</p>
+                <h2 className="mt-3 font-serif text-3xl font-bold leading-tight sm:text-4xl">My Christmas Colouring Book</h2>
+                <p className="mt-4 max-w-2xl text-base leading-relaxed text-forest-800">A festive, print-at-home colouring book with Christmas line art, including Santa, gifts, holly and a tree.</p>
+                <ul className="kids-product-list"><li>22-page A4 PDF, ready to print</li><li>Black-and-white illustrations to colour</li><li>Instant download after checkout</li></ul>
+                <a href="https://payhip.com/b/LOaAh" className="kids-primary-cta mt-6 self-start">Get the colouring book <span className="ml-2">· £3.99</span></a>
+                <p className="mt-3 text-sm text-forest-700">Sold through Payhip. Printable downloads don&apos;t include tree planting.</p>
+              </div>
+            </article>
+
             <div id="after-school-hour" className="kids-feature-card scroll-mt-28 overflow-hidden rounded-[2rem] border border-forest-900/10 bg-white shadow-[0_24px_70px_-36px_rgba(15,41,30,.35)]">
               <div className="grid lg:grid-cols-[0.95fr_1.05fr]">
                 <div className="kids-feature-gallery p-4 sm:p-6 lg:p-8">
