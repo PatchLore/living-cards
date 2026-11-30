@@ -10,13 +10,13 @@ export async function generateMetadata({ searchParams }: Props): Promise<Metadat
   const params = await searchParams;
   const personalised = Object.keys(params).length > 0;
   return {
-    title: "For Kids — Personalised Stories & Screen-Free Activity Packs",
-    description: "Personalised Santa letters, advent stories and keepsakes, plus printable screen-free activity packs for ages 6–8.",
+    title: "For Kids — Christmas Colouring Book & Personalised Stories",
+    description: "Shop CardRoots' 22-page A4 Christmas colouring book PDF for £3.99, plus personalised Santa stories, keepsakes and printable screen-free activities.",
     alternates: { canonical: "/kids" },
     robots: personalised ? { index: false, follow: false, noarchive: true, googleBot: { index: false, follow: false } } : { index: true, follow: true },
     referrer: "no-referrer",
-    openGraph: { title: "Stories & Screen-Free Activities | CardRoots For Kids", description: "Personalised keepsakes and printable screen-free activity packs for children ages 6–8.", url: "/kids" },
-    twitter: { title: "CardRoots For Kids", description: "Personalised keepsakes and printable screen-free activity packs for children ages 6–8." },
+    openGraph: { title: "Christmas Colouring Book & Activities for Kids | CardRoots", description: "A 22-page A4 Christmas colouring book PDF, personalised keepsakes and printable activities for kids.", url: "/kids" },
+    twitter: { title: "Christmas Colouring Book & Kids Activities | CardRoots", description: "A 22-page A4 Christmas colouring book PDF, personalised keepsakes and printable activities for kids." },
   };
 }
 

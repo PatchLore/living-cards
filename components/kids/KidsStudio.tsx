@@ -188,10 +188,34 @@ export default function KidsStudio({ initialData, recipientOnly = false, shareId
             <h1 className="max-w-3xl font-serif text-4xl font-bold leading-tight tracking-tight text-white sm:text-5xl">Magical moments with their name written right into the scene.</h1>
             <p className="mt-5 max-w-3xl text-base leading-relaxed text-parchment-200 sm:text-lg">From official North Pole scrolls and a 24-chapter advent story to Tooth Fairy receipts and party invites. Personalise an animated experience, share a little magic, and plant a real tree.</p>
             <div className="mt-6 flex flex-wrap gap-2 text-sm sm:text-sm">{["⚡ Instant shareable link", "🌱 Every personalised order plants a tree", "🔒 First names only, no photos", "🏘️ 24-chapter advent story"].map(text => <span key={text} className="rounded-xl border border-forest-700 bg-forest-950/50 px-3 py-2">{text}</span>)}</div>
-            <nav aria-label="Kids studio sections" className="mt-7 flex flex-wrap gap-5 text-sm font-semibold text-amber-200"><a href="#studio" className="hover:underline">Personalise a creation ↓</a><a href="#after-school-hour" className="hover:underline">Printable activity cards</a><a href="#screen-free-packs" className="hover:underline">Screen-free packs</a><a href="#rainy-day-packs" className="hover:underline">Rainy day packs</a><a href="#bundles" className="hover:underline">Christmas bundle</a><a href="#privacy-trust" className="hover:underline">Our parent promise</a></nav>
+            <nav aria-label="Kids studio sections" className="mt-7 flex flex-wrap gap-5 text-sm font-semibold text-amber-200"><a href="#studio" className="hover:underline">Personalise a creation ↓</a><a href="#christmas-colouring-book" className="hover:underline">Christmas colouring book</a><a href="#after-school-hour" className="hover:underline">Printable activity cards</a><a href="#screen-free-packs" className="hover:underline">Screen-free packs</a><a href="#rainy-day-packs" className="hover:underline">Rainy day packs</a><a href="#bundles" className="hover:underline">Christmas bundle</a><a href="#privacy-trust" className="hover:underline">Our parent promise</a></nav>
           </div>
         </section>
       </>}
+
+      {!preview && <section id="christmas-colouring-book" className="no-print border-b border-parchment-300 bg-parchment-100 px-5 py-10 text-forest-900 sm:px-8 sm:py-14">
+        <div className="mx-auto max-w-7xl">
+          <p className="mb-4 text-sm font-bold uppercase tracking-[0.18em] text-forest-700">Christmas printable</p>
+          <article className="grid overflow-hidden rounded-3xl border border-forest-900/10 bg-white shadow-sm sm:grid-cols-[0.8fr_1.2fr]">
+            <Image src="/kids/christmas-colouring-book-cover.png" alt="Cover of My Christmas Colouring Book by CardRoots" width={1200} height={1697} className="h-full w-full object-cover object-top" />
+            <div className="flex flex-col p-5 sm:p-6">
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="rounded-full bg-amber-100 px-3 py-1 text-xs font-bold text-forest-900">22-PAGE PDF</span>
+                <span className="text-xs font-semibold uppercase tracking-wider text-forest-700">A4 · Instant download</span>
+              </div>
+              <h2 className="mt-3 font-serif text-2xl font-bold">My Christmas Colouring Book</h2>
+              <p className="mt-3 text-sm leading-relaxed text-forest-800">A festive, print-at-home colouring book with Christmas line art, including Santa, gifts, holly and a tree.</p>
+              <ul className="mt-4 space-y-2 text-sm text-forest-800">
+                <li>22-page A4 PDF, ready to print</li>
+                <li>Black-and-white illustrations to colour</li>
+                <li>Instant download after checkout</li>
+              </ul>
+              <a href="https://payhip.com/b/LOaAh" className="mt-5 inline-flex min-h-11 items-center justify-center self-start rounded-full bg-forest-900 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-forest-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest-700">Get the colouring book · £3.99</a>
+              <p className="mt-3 text-xs text-forest-700">Sold through Payhip. Printable downloads don&apos;t include tree planting.</p>
+            </div>
+          </article>
+        </div>
+      </section>}
 
       {!preview && <section id="after-school-hour" className="no-print border-b border-parchment-300 bg-parchment-50 px-5 py-10 text-forest-900 sm:px-8 sm:py-14">
         <div className="mx-auto grid max-w-7xl items-center gap-8 lg:grid-cols-[0.9fr_1.1fr]">
