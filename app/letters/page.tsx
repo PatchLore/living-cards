@@ -29,7 +29,7 @@ export const metadata: Metadata = {
 const LINKS = {
   kit: "https://payhip.com/b/B6T3p",
   stamps: "https://payhip.com/b/BMmGg",
-  bundle: "https://payhip.com/b/tBAVu",
+  bundle: "https://payhip.com/b/bUxZt",
 };
 
 const NOTIFY = "mailto:info@cardroots.com?subject=Letters%20shop%20-%20tell%20me%20when%20it%20opens";
