@@ -29,6 +29,7 @@ export const metadata: Metadata = {
 const LINKS = {
   kit: "https://payhip.com/b/B6T3p",
   stamps: "https://payhip.com/b/BMmGg",
+  bundle: "https://payhip.com/b/tBAVu",
 };
 
 const NOTIFY = "mailto:info@cardroots.com?subject=Letters%20shop%20-%20tell%20me%20when%20it%20opens";
@@ -120,7 +121,7 @@ export default function LettersPage() {
               ))}
             </ul>
             <div className="mt-6">
-              <BuyButton href={LINKS.kit} label="Get the kit" />
+              <BuyButton href={LINKS.kit} label="Get the kit · £3.99" />
             </div>
             <p className="mt-3 text-sm text-ink/55">Instant digital download. Nothing is posted to you.</p>
           </div>
@@ -139,7 +140,7 @@ export default function LettersPage() {
               a real stamp for the post.
             </p>
             <div className="mt-6">
-              <BuyButton href={LINKS.stamps} label="Get Series 01" />
+              <BuyButton href={LINKS.stamps} label="Get Series 01 · £3.99" />
             </div>
             <p className="mt-3 text-sm text-ink/55">Instant digital download.</p>
           </div>
@@ -152,6 +153,22 @@ export default function LettersPage() {
               className="h-auto w-full rounded-xl"
             />
           </div>
+        </section>
+
+        {/* Bundle */}
+        <section id="bundle" className="mt-20 scroll-mt-24 rounded-2xl border border-berry/20 bg-white p-8 text-center shadow-lg sm:p-10">
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-berry">Both together</p>
+          <h2 className="mt-3 font-display text-3xl italic text-ink sm:text-4xl">The Pen Pal Bundle</h2>
+          <p className="mx-auto mt-4 max-w-xl text-ink/70">
+            The Pen Pal Starter Kit and Letterbox Morning Series 01 in one download. Write the letter, fold the envelope and seal it with a
+            sticker.
+          </p>
+          <p className="mt-5 font-display text-4xl text-ink">£5.99</p>
+          <p className="mt-1 text-sm text-ink/55">Save £1.99 · £7.98 separately</p>
+          <div className="mt-6">
+            <BuyButton href={LINKS.bundle} label="Get the Pen Pal Bundle" />
+          </div>
+          <p className="mt-3 text-sm text-ink/55">Instant digital download. Nothing is posted to you.</p>
         </section>
 
         {/* How it works */}
