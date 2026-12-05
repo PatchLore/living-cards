@@ -249,12 +249,17 @@ export default function KidsStudio({ initialData, recipientOnly = false, shareId
         </section>
         <nav aria-label="Kids page sections" className="no-print kids-category-nav sticky top-0 z-20 border-b border-parchment-300 bg-parchment-50/95 px-4 py-3 shadow-sm backdrop-blur sm:px-8">
           <div className="mx-auto flex max-w-7xl gap-2 overflow-x-auto pb-1 text-sm font-semibold text-forest-800">
-            <a href="#printables" className="kids-nav-chip">Printable packs</a><a href="#screen-free-packs" className="kids-nav-chip">Screen-free</a><a href="#christmas-colouring-book" className="kids-nav-chip">Colouring book</a><a href="#christmas-packs" className="kids-nav-chip">Christmas</a><a href="#rainy-day-packs" className="kids-nav-chip">Rainy days</a><a href="#printable-bundles" className="kids-nav-chip">Printable bundles</a><a href="#studio" className="kids-nav-chip">Kids Studio</a><a href="#bundles" className="kids-nav-chip">Studio pricing</a><a href="#privacy-trust" className="kids-nav-chip">Parent promise</a>
+            <a href="#printables" className="kids-nav-chip">Printable packs</a><a href="#older-kids" className="kids-nav-chip">Game design book (8–14)</a><a href="#screen-free-packs" className="kids-nav-chip">Screen-free</a><a href="#christmas-colouring-book" className="kids-nav-chip">Colouring book</a><a href="#christmas-packs" className="kids-nav-chip">Christmas</a><a href="#rainy-day-packs" className="kids-nav-chip">Rainy days</a><a href="#printable-bundles" className="kids-nav-chip">Printable bundles</a><a href="#studio" className="kids-nav-chip">Kids Studio</a><a href="#bundles" className="kids-nav-chip">Studio pricing</a><a href="#privacy-trust" className="kids-nav-chip">Parent promise</a>
           </div>
         </nav>
 
         <section id="printables" className="no-print kids-shop-section px-5 py-12 text-forest-900 sm:px-8 sm:py-16 lg:py-20">
           <div className="mx-auto max-w-7xl">
+            <a id="older-kids" href="/from-player-to-creator" className="mb-8 flex scroll-mt-28 flex-col items-center gap-5 rounded-3xl bg-[#0e1b33] p-6 text-white shadow-lg transition hover:shadow-xl sm:flex-row sm:p-8">
+              <Image src="/from-player-to-creator/cover.jpg" alt="From Player to Creator book cover" width={1001} height={1415} className="h-auto w-28 shrink-0 rounded shadow-xl" />
+              <span className="min-w-0 flex-1 text-center sm:text-left"><span className="block font-mono text-xs font-semibold uppercase tracking-widest text-[#5fd3e6]">For older kids · Ages 8–14</span><span className="mt-1 block font-serif text-2xl font-bold">From Player to Creator</span><span className="mt-2 block text-sm leading-relaxed text-white/80">A 110-page, screen-free workbook that teaches kids to design their own video game, with a pencil and dice. £9.99 paperback on Amazon. Free Module 1 sample.</span></span>
+              <span className="shrink-0 rounded-full bg-[#f5a524] px-5 py-2.5 text-sm font-bold text-[#0e1b33]">See the book →</span>
+            </a>
             <article id="christmas-colouring-book" className="mb-8 grid scroll-mt-28 overflow-hidden rounded-[2rem] border border-forest-900/10 bg-white shadow-[0_24px_70px_-36px_rgba(15,41,30,.35)] sm:grid-cols-[0.7fr_1.3fr]">
               <Image src="/kids/christmas-colouring-book-cover.png" alt="Cover of My Christmas Colouring Book by CardRoots" width={1200} height={1697} className="h-full max-h-[30rem] w-full bg-parchment-100 object-contain p-4" />
               <div className="flex flex-col justify-center p-6 sm:p-9">
@@ -350,12 +355,6 @@ export default function KidsStudio({ initialData, recipientOnly = false, shareId
                 <article className="kids-bundle-card"><p className="kids-bundle-kicker">A little of everything</p><h3>Family Bundle</h3><p className="kids-bundle-total">£9</p><p className="kids-bundle-savings">Save 99p <span>· £9.99 separately</span></p><ul><li>After-School Hour</li><li>7-Day Screen-Free Reset</li><li>30-Day Screen-Free Challenge</li></ul><a href="https://payhip.com/b/9FqIa" className="kids-bundle-cta">Get the Family Bundle <span>→</span></a></article>
               </div>
             </section>
-
-            <a href="/from-player-to-creator" className="mt-8 flex flex-col items-center gap-5 rounded-3xl bg-[#0e1b33] p-6 text-white shadow-lg transition hover:shadow-xl sm:flex-row sm:p-8">
-              <Image src="/from-player-to-creator/cover.jpg" alt="From Player to Creator book cover" width={1001} height={1415} className="h-auto w-28 shrink-0 rounded shadow-xl" />
-              <span className="min-w-0 flex-1 text-center sm:text-left"><span className="block font-mono text-xs font-semibold uppercase tracking-widest text-[#5fd3e6]">For older kids · Ages 8–14</span><span className="mt-1 block font-serif text-2xl font-bold">From Player to Creator</span><span className="mt-2 block text-sm leading-relaxed text-white/80">A 110-page, screen-free workbook that teaches kids to design their own video game, with a pencil and dice. £9.99 paperback on Amazon. Free Module 1 sample.</span></span>
-              <span className="shrink-0 rounded-full bg-[#f5a524] px-5 py-2.5 text-sm font-bold text-[#0e1b33]">See the book →</span>
-            </a>
           </div>
         </section>
       </>}
