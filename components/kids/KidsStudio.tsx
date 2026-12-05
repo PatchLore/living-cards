@@ -350,6 +350,12 @@ export default function KidsStudio({ initialData, recipientOnly = false, shareId
                 <article className="kids-bundle-card"><p className="kids-bundle-kicker">A little of everything</p><h3>Family Bundle</h3><p className="kids-bundle-total">£9</p><p className="kids-bundle-savings">Save 99p <span>· £9.99 separately</span></p><ul><li>After-School Hour</li><li>7-Day Screen-Free Reset</li><li>30-Day Screen-Free Challenge</li></ul><a href="https://payhip.com/b/9FqIa" className="kids-bundle-cta">Get the Family Bundle <span>→</span></a></article>
               </div>
             </section>
+
+            <a href="/from-player-to-creator" className="mt-8 flex flex-col items-center gap-5 rounded-3xl bg-[#0e1b33] p-6 text-white shadow-lg transition hover:shadow-xl sm:flex-row sm:p-8">
+              <Image src="/from-player-to-creator/cover.jpg" alt="From Player to Creator book cover" width={1001} height={1415} className="h-auto w-28 shrink-0 rounded shadow-xl" />
+              <span className="min-w-0 flex-1 text-center sm:text-left"><span className="block font-mono text-xs font-semibold uppercase tracking-widest text-[#5fd3e6]">For older kids · Ages 8–14</span><span className="mt-1 block font-serif text-2xl font-bold">From Player to Creator</span><span className="mt-2 block text-sm leading-relaxed text-white/80">A 110-page, screen-free workbook that teaches kids to design their own video game, with a pencil and dice. £9.99 paperback on Amazon. Free Module 1 sample.</span></span>
+              <span className="shrink-0 rounded-full bg-[#f5a524] px-5 py-2.5 text-sm font-bold text-[#0e1b33]">See the book →</span>
+            </a>
           </div>
         </section>
       </>}
