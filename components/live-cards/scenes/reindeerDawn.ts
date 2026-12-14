@@ -98,6 +98,27 @@ function drawReindeer(ctx: Ctx, t: number) {
     ctx.fill();
   }
 
+  // neck with a pale ruff, drawn before the body so the body covers its base
+  ctx.save();
+  ctx.translate(2, -128);
+  ctx.rotate(nod);
+  ctx.fillStyle = "#724428";
+  ctx.beginPath();
+  ctx.moveTo(-34, 16);
+  ctx.quadraticCurveTo(-6, -22, 14, -62);
+  ctx.lineTo(40, -52);
+  ctx.quadraticCurveTo(30, -14, 24, 30);
+  ctx.closePath();
+  ctx.fill();
+  ctx.fillStyle = "#b58e66";
+  ctx.beginPath();
+  ctx.moveTo(38, -46);
+  ctx.quadraticCurveTo(29, -14, 23, 30);
+  ctx.quadraticCurveTo(10, -6, 38, -46);
+  ctx.closePath();
+  ctx.fill();
+  ctx.restore();
+
   // body
   ctx.fillStyle = coat;
   ctx.beginPath();
@@ -117,31 +138,9 @@ function drawReindeer(ctx: Ctx, t: number) {
   ctx.ellipse(-140, -122, 7, 10, 0.6, 0, TAU);
   ctx.fill();
 
-  // neck with a shaggy cream mane, then head (nodding gently)
   ctx.save();
   ctx.translate(2, -128);
   ctx.rotate(nod);
-  ctx.fillStyle = "#6e4128";
-  ctx.beginPath();
-  ctx.moveTo(-26, 30);
-  ctx.quadraticCurveTo(-10, -30, 14, -58);
-  ctx.lineTo(40, -50);
-  ctx.quadraticCurveTo(26, -10, 22, 34);
-  ctx.closePath();
-  ctx.fill();
-  // soft pale ruff down the front of the neck, ending in shaggy tufts
-  ctx.fillStyle = "#b58e66";
-  ctx.beginPath();
-  ctx.ellipse(25, -4, 9, 34, 0.12, 0, TAU);
-  ctx.fill();
-  for (let k = 0; k < 3; k++) {
-    ctx.beginPath();
-    ctx.moveTo(16 + k * 6, 22);
-    ctx.lineTo(19 + k * 6, 40);
-    ctx.lineTo(24 + k * 6, 22);
-    ctx.closePath();
-    ctx.fill();
-  }
 
   // head
   ctx.save();
@@ -195,7 +194,7 @@ function drawReindeer(ctx: Ctx, t: number) {
   ctx.strokeStyle = "rgba(255,200,120,0.35)";
   ctx.lineWidth = 3;
   ctx.beginPath();
-  ctx.ellipse(-56, -104, 80, 38, -0.03, Math.PI * 1.1, Math.PI * 1.9);
+  ctx.ellipse(-56, -104, 80, 38, -0.03, Math.PI * 1.1, Math.PI * 1.6);
   ctx.stroke();
   ctx.globalCompositeOperation = "source-over";
   ctx.restore();
